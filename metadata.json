@@ -1,0 +1,6 @@
+{
+  "name": "Aaiyra AI",
+  "description": "Multilingual emotional female AI voice companion speaking natural Odia, English, and Hindi with real-time Gemini Live voice streaming and device control.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
